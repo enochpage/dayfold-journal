@@ -12,5 +12,29 @@
       "completed": [],
       "unfinished": []
     }
+  },
+  "2026-12-15/0": {
+    "updated": 1797354866346,
+    "note": "",
+    "mini": false,
+    "done": [
+      "full/arms",
+      "full/chin"
+    ],
+    "completion": {
+      "session": "Morning — Mobility B",
+      "count": 2,
+      "total": 5,
+      "percent": 40,
+      "completed": [
+        "March & arm swings",
+        "Gentle chin retractions"
+      ],
+      "unfinished": [
+        "Side-lying open book",
+        "Wall slides",
+        "Doorway chest stretch"
+      ]
+    }
   }
 }
