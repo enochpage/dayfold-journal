@@ -38,7 +38,7 @@
     }
   },
   "2026-12-15/1": {
-    "updated": 1797390313914,
+    "updated": 1797390407354,
     "note": "",
     "mini": false,
     "done": [
@@ -48,13 +48,14 @@
       "full/squat",
       "full/bridge",
       "full/calf",
-      "full/heel"
+      "full/heel",
+      "full/bird"
     ],
     "completion": {
       "session": "Evening — Strength A",
-      "count": 7,
+      "count": 8,
       "total": 11,
-      "percent": 64,
+      "percent": 73,
       "completed": [
         "Easy treadmill walk",
         "Bodyweight hip hinge",
@@ -62,10 +63,10 @@
         "Bodyweight squat",
         "Glute bridge",
         "Supported calf raises",
-        "Supine heel slides"
+        "Supine heel slides",
+        "Modified bird dog"
       ],
       "unfinished": [
-        "Modified bird dog",
         "Supported single-leg balance",
         "Slow walk",
         "Relaxed breathing"
