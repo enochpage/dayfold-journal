@@ -38,24 +38,25 @@
     }
   },
   "2026-12-15/1": {
-    "updated": 1797389786064,
+    "updated": 1797389886373,
     "note": "",
     "mini": false,
     "done": [
       "full/walk",
-      "full/hinge"
+      "full/hinge",
+      "full/squatHold"
     ],
     "completion": {
       "session": "Evening — Strength A",
-      "count": 2,
+      "count": 3,
       "total": 11,
-      "percent": 18,
+      "percent": 27,
       "completed": [
         "Easy treadmill walk",
-        "Bodyweight hip hinge"
+        "Bodyweight hip hinge",
+        "Supported shallow squat"
       ],
       "unfinished": [
-        "Supported shallow squat",
         "Bodyweight squat",
         "Glute bridge",
         "Supported calf raises",
