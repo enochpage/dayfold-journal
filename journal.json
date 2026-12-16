@@ -36,5 +36,34 @@
         "Doorway chest stretch"
       ]
     }
+  },
+  "2026-12-15/1": {
+    "updated": 1797389599557,
+    "note": "",
+    "mini": false,
+    "done": [
+      "full/walk"
+    ],
+    "completion": {
+      "session": "Evening — Strength A",
+      "count": 1,
+      "total": 11,
+      "percent": 9,
+      "completed": [
+        "Easy treadmill walk"
+      ],
+      "unfinished": [
+        "Bodyweight hip hinge",
+        "Supported shallow squat",
+        "Bodyweight squat",
+        "Glute bridge",
+        "Supported calf raises",
+        "Supine heel slides",
+        "Modified bird dog",
+        "Supported single-leg balance",
+        "Slow walk",
+        "Relaxed breathing"
+      ]
+    }
   }
 }
