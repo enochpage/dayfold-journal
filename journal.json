@@ -74,5 +74,23 @@
       ],
       "unfinished": []
     }
+  },
+  "2026-12-16/1": {
+    "updated": 1797518326958,
+    "note": "",
+    "mini": false,
+    "done": [
+      "full/easy"
+    ],
+    "completion": {
+      "session": "Evening — Easy walk (optional)",
+      "count": 1,
+      "total": 1,
+      "percent": 100,
+      "completed": [
+        "Easy walk"
+      ],
+      "unfinished": []
+    }
   }
 }
